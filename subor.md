@@ -1,1 +1,1 @@
-Text testovacieho suboru
+Text testovaci subor

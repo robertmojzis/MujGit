@@ -1,1 +1,2 @@
-Text testovaci subor
+Novy text
+
